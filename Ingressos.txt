@@ -1,0 +1,93 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace VendaDeIngressos.Models
+{
+    public class Ingressos
+    {
+        // atributos
+        private string name;
+        private string price;
+        private string description;
+        private string hour;
+        private string localization;
+        private string indication;
+
+	//Método construtor
+        public People(string name, string price , string description , string hour, string localization , string indication)
+        {
+            setName(name);
+            setPrice(price);
+            setDescription(description);
+            setHour(hour);
+            setLocalization(localization)
+	    setIndication(indication);
+
+        }
+        
+
+
+        public string getName()
+        {
+            return name;
+        }
+
+        public void setName(string name)
+        {
+            this.name = name;
+        }
+
+        public string getPrice()
+        {
+            return price;
+        }
+
+        public void setPrice(string price)
+        {
+            this.price = price;
+        }
+
+        public string getDescription()
+        {
+            return description;
+        }
+
+        public void setDescription(string description)
+        {
+            this.description = description;
+        }
+
+        public string getHour()
+        {
+            return hour;
+        }
+
+        public void setHour(string hour)
+        {
+           this.hour = hour;
+        }
+
+        public string getLocalization ()
+        {
+            return localization;
+        }
+
+        public void setLocalization (string localization)
+        {
+            this.localization = localization;
+        }
+
+        public string getIndication ()
+        {
+            return indication;
+        }
+
+        public void SetIndication (string indication)
+        {
+            this.indication = indication;
+        }
+    }
+}

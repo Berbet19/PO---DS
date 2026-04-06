@@ -1,0 +1,75 @@
+namespace VendaDeIngressos.Models
+{
+    public class People
+    {
+        // Atributos
+        private string name;
+        private string email;
+        private string cpf;
+        private string dtBirthday;
+        private string password;
+
+        //Método construtor
+        public People(string name, string email , string cpf , string dtBirthday, string passworld)
+        {
+            setName(name);
+            setEmail(email);
+            setCpf(cpf);
+            setDtBirthday(dtBirthday);
+            setPassword(passworld);
+
+        }
+
+        //Métodos
+        public string getDtBirthday()
+        {
+            return dtBirthday;
+        }
+
+        public void setDtBirthday(string dtBirhday)
+        {
+            this.dtBirthday = dtBirthday;
+        }
+
+        public string getName()
+        {
+            return name;
+        }
+
+        public void setName(string name)
+        {
+            this.name = name;
+        }
+
+        public string getEmail()
+        {
+            return email;
+        }
+
+        public void setEmail(string email)
+        {
+            this.email = email;
+        }
+
+        public string getCpf()
+        {
+            return cpf;
+        }
+
+        public void setCpf(string cpf)
+        {
+            this.cpf = cpf;
+        }
+
+        public string getPassword()
+        {
+            return password;
+        }
+
+        public void setPassword(string password)
+        {
+            this.password = password;
+        }
+
+    }
+}

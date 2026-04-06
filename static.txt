@@ -1,0 +1,6 @@
+using VendaDeIngressos.Models;
+
+People pessoa1  = new People("Berbet", "juju@email.com" , "002554548-23", "19/04", "2026");
+
+
+Console.WriteLine(pessoa1.getName());
